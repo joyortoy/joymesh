@@ -10,7 +10,7 @@ A JoyMesh-local `distributed_scheduler` package briefly owned fleet placement,
 queues, fairness, worker leases, and scheduler HA. That work belongs in an
 external planning or control-plane layer.
 
-JoyMesh remains an open-source, reusable harness execution and worker runtime
+JoyMesh remains a source-available, reusable harness execution and worker runtime
 layer that can serve any planning agent.
 
 ## Decision

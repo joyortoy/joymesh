@@ -53,4 +53,4 @@ Keep each pull request focused. Include:
 
 New behavior should include tests. User-facing changes should update the
 relevant documentation. By contributing, you agree that your contribution is
-licensed under the repository's Apache License 2.0.
+licensed under the repository's [MITNC-1.0 license](LICENSE).
