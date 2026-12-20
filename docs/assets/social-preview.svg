@@ -45,6 +45,6 @@
     <rect x="96" y="262" width="116" height="7" rx="3.5" fill="url(#accent)"/>
     <text x="96" y="340" fill="#d6e8f1" font-size="34" font-weight="520">Keep your agent. Add specialized layers.</text>
     <text x="96" y="402" fill="#91adba" font-size="25">Delegate  ·  Route  ·  Recombine</text>
-    <text x="96" y="522" fill="#75dfe7" font-size="22" font-weight="600">OPEN SOURCE  /  PYTHON SDK  /  CLI  /  API</text>
+    <text x="96" y="522" fill="#75dfe7" font-size="22" font-weight="600">PYTHON SDK  /  CLI  /  API</text>
   </g>
 </svg>

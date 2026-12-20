@@ -52,5 +52,5 @@ Keep each pull request focused. Include:
 - any security, compatibility, or migration considerations.
 
 New behavior should include tests. User-facing changes should update the
-relevant documentation. By contributing, you agree that your contribution is
-licensed under the repository's Apache License 2.0.
+relevant documentation. Please agree on contribution terms with the
+maintainer before submitting code.

@@ -2,7 +2,7 @@
 
 **Give one planning agent a team of specialized workers—without changing your harness.**
 
-JoyMesh is an open-source delegation and routing layer for coding agents. Your
+JoyMesh is a delegation and routing layer for coding agents. Your
 favorite agent remains the planner. JoyMesh sends bounded subtasks to the most
 suitable harness and model, runs independent work in parallel, then returns
 compact results and evidence to the original agent.
@@ -213,7 +213,7 @@ tests, documentation, and small end-to-end examples. Read
 
 ## License
 
-JoyMesh is licensed under the [Apache License 2.0](LICENSE).
+All rights reserved. See the [copyright notice](LICENSE) for prior grants and exceptions.
 
 ## Codex development environment
 
